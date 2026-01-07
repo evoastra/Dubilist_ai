@@ -1,0 +1,11 @@
+version: "3.9"
+
+services:
+  listing-api:
+    container_name: listing-description-api
+    build: .
+    ports:
+      - "8081:8081"
+    environment:
+      GEMINI_API_KEY: "AIzaSyAYi8_ZS419pCGpgUbnEws-9UXHas1wfxI"
+    restart: unless-stopped
