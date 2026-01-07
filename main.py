@@ -16,7 +16,7 @@ load_dotenv()
 
 
 
-GEMINI_API_KEY = "AIzaSyAYi8_ZS419pCGpgUbnEws-9UXHas1wfxI"  # Replace with your actual key or use os.getenv("GEMINI_API_KEY")
+GEMINI_API_KEY = os.getenv("GEMINI_API_KEY")  # Replace with your actual key or use os.getenv("GEMINI_API_KEY")
 if not GEMINI_API_KEY:
     raise ValueError("GEMINI_API_KEY not found in environment variables!")
 
