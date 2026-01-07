@@ -8,6 +8,8 @@ from google import genai
 from dotenv import load_dotenv
 from pydantic import BaseModel
 from urllib.parse import unquote
+import os  
+
 
 # --------------------------------------------------
 # Load environment variables
